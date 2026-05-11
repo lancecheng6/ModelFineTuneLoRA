@@ -1,0 +1,19 @@
+# 排除不可上傳資料夾
+Gemma-2b(不可上傳)/
+
+# 排除 Chronos 資料夾內的特定項目
+Chronos/Kaggle NoteBook/
+Chronos/Chronos(LoRA)_.py
+Chronos/Kaggle Export.py
+
+# 其他常見排除
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
