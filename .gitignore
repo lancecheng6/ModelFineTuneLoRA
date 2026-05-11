@@ -1,5 +1,6 @@
 # 排除不可上傳資料夾
 Gemma-2b(不可上傳)/
+Chronos/不可上傳/
 
 # 排除 Chronos 資料夾內的特定項目
 Chronos/Kaggle NoteBook/
